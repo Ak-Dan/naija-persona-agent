@@ -1,0 +1,12 @@
+# Purpose: Centralizes lightweight Python tooling configuration.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = [
+  "ignore:The default value of `allowed_objects`:langchain_core._api.deprecation.LangChainPendingDeprecationWarning"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

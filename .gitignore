@@ -1,0 +1,21 @@
+# Purpose: Excludes local caches, secrets, virtualenvs, and generated artifacts.
+
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+chroma/
+data/raw/
+data/processed/
+data/indexed/
+reports/
+*.log
